@@ -1,0 +1,4 @@
+.venv
+certificates_report.csv
+test.crt
+test.key
