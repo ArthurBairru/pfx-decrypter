@@ -27,7 +27,7 @@ Desenvolvido com foco em segurança e usabilidade, utilizando a biblioteca crypt
 
 #### Passo 0 (Opcional): Testar com Arquivo .pfx de Exemplo:
 
-```
+```python
 # 1. Criar chave privada, usando openssl (baixe o instalador em https://slproweb.com/products/Win32OpenSSL.html; posteriormente, adicione o executável ao PATH de sua máquina)
 openssl genrsa -out test.key 2048
 
@@ -47,7 +47,7 @@ git clone https://github.com/ArthurBairru/pfx-decrypter.git
 
 #### Passo 2: Configurar Ambiente Virtual
 
-```
+```python
 # Criação Ambiente Virtual
 python -m venv .venv
 
